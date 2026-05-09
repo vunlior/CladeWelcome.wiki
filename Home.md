@@ -23,6 +23,12 @@ If you found a bug or need help, please use:
 
 ---
 
+**Support:**
+1) TON: UQAOpbz1Wbropf55cnuj_Bi4Km7d7ymwCHoOFDBwQOFI1lvJ
+2) USDT: 0x640ce23ebb593dc526cc635f9667885576a3b4fb
+3) BTC: bc1qjzv89lzmn75xl4m7gqhmkmpkggxrfv93z0jpd8
+---
+
 ## Useful Information
 Please always use the latest plugin version to avoid outdated bugs and compatibility problems.
 

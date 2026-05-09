@@ -14,5 +14,5 @@ Allows admin-style join messages to be shown when a player has this permission.
 - OP messages (scadewelcome.op):
 Allows operator-style join messages for players with this permission or OP status.
 
-- scadewelcome.lang:
+- (scadewelcome.lang):
 Allows players or admins to change the plugin language

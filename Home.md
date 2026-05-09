@@ -35,6 +35,7 @@ Server software supported:
 - Paper
 - Purpur
 - Spigot
+- Bukkit
 
 Java versions:
 - Java 21+

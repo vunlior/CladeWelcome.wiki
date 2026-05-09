@@ -10,7 +10,6 @@ Here you can find documentation, commands, permissions, and other useful informa
 - [Installation](../../CladeWelcome/wiki/Installation)
 - [Commands](../../CladeWelcome/wiki/Commands)
 - [Permissions](../../CladeWelcome/wiki/Permissions)
-- [Configuration](../../CladeWelcome/wiki/Configuration)
 - [FAQ](../../CladeWelcome/wiki/FAQ)
 - [Support](../../CladeWelcome/wiki/Support)
 

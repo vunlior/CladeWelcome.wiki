@@ -19,7 +19,7 @@ Here you can find documentation, commands, permissions, and other useful informa
 If you found a bug or need help, please use:
 - Issues tab for bug reports
 - Discussions tab for questions and suggestions
-
+- Discord: https://discord.gg/7hyCK5NC
 ---
 
 **Support:**

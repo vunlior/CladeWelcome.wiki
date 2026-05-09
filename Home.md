@@ -7,12 +7,12 @@ Here you can find documentation, commands, permissions, and other useful informa
 ---
 
 ## Quick Links
-- [Installation](../../wiki/Installation)
-- [Commands](../../wiki/Commands)
-- [Permissions](../../wiki/Permissions)
-- [Configuration](../../wiki/Configuration)
-- [FAQ](../../wiki/FAQ)
-- [Support](../../wiki/Support)
+- [Installation](../../CladeWelcome/wiki/Installation)
+- [Commands](../../CladeWelcome/wiki/Commands)
+- [Permissions](../../CladeWelcome/wiki/Permissions)
+- [Configuration](../../CladeWelcome/wiki/Configuration)
+- [FAQ](../../CladeWelcome/wiki/FAQ)
+- [Support](../../CladeWelcome/wiki/Support)
 
 ---
 

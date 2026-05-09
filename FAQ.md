@@ -5,7 +5,7 @@ CladeWelcome is a lightweight Minecraft plugin that displays customizable welcom
 
 Does it support multiple languages?
 
-Yes. The plugin supports English, Russian, and Uzbek. You can change the language in the configuration file.
+Yes. The plugin supports en, ru, uz, de, es, tr. You can change the language in the configuration file.
 
 Can I customize the messages?
 

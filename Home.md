@@ -22,7 +22,7 @@ If you found a bug or need help, please use:
 - Discord: https://discord.gg/7hyCK5NC
 ---
 
-**Support:**
+**Donate:**
 1) TON: UQAOpbz1Wbropf55cnuj_Bi4Km7d7ymwCHoOFDBwQOFI1lvJ
 2) USDT: 0x640ce23ebb593dc526cc635f9667885576a3b4fb
 3) BTC: bc1qjzv89lzmn75xl4m7gqhmkmpkggxrfv93z0jpd8
